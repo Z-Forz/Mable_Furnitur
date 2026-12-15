@@ -1,0 +1,135 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    /* Typography */
+    --font-display: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+    --font-headline: 'Manrope', ui-sans-serif, system-ui, sans-serif;
+    --font-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-label: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'Red Hat Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Brand & Surface Colors (Earthen Brutalism) */
+    --color-deep-olive-brown: #363020;
+    --color-primary: #363020;
+    --color-on-primary: #FBF0D8;
+    --color-muted-charcoal: #605C4E;
+    --color-vintage-olive: #A49966;
+    --color-sage-beige: #C7C7A6;
+    --color-pale-lime: #EAFFDA;
+
+    --color-surface: #F7F0DE;
+    --color-surface-warm: #E9E2D0;
+    --color-surface-sage: #C7C7A6;
+    --color-surface-lime: #EAFFDA;
+    --color-surface-dark: #363020;
+    --color-surface-charcoal: #605C4E;
+
+    --color-on-surface: #201B0D;
+    --color-on-surface-muted: #4D4635;
+    --color-on-dark: #FBF0D8;
+    --color-on-dark-muted: #EDE1CA;
+
+    --color-accent: #A49966;
+    --color-on-accent: #201B0D;
+
+    --color-border-subtle: #B1AB9A;
+    --color-border-dark: #4D4635;
+
+    --color-error: #BA1A1A;
+    --color-on-error: #FFFFFF;
+
+    /* Spacing */
+    --spacing-gutter-xs: 4px;
+    --spacing-gutter-sm: 8px;
+    --spacing-gutter-md: 16px;
+    --spacing-gutter-lg: 24px;
+    --spacing-gutter-xl: 32px;
+    --spacing-section-md: 64px;
+    --spacing-section-lg: 96px;
+    --spacing-page-margin: 48px;
+
+    /* Typography Scale */
+    --text-display-xl: 64px;
+    --text-display-xl--line-height: 68px;
+    --text-display-xl--letter-spacing: -1.5px;
+    --text-display-xl-mobile: 32px;
+    --text-display-xl-mobile--line-height: 36px;
+    --text-display-xl-mobile--letter-spacing: -0.75px;
+    --text-display-lg: 48px;
+    --text-display-lg--line-height: 54px;
+    --text-display-lg--letter-spacing: -1px;
+    --text-display-lg-mobile: 28px;
+    --text-display-lg-mobile--line-height: 34px;
+    --text-display-lg-mobile--letter-spacing: -0.5px;
+    --text-headline-lg: 36px;
+    --text-headline-lg--line-height: 42px;
+    --text-headline-lg--letter-spacing: -0.5px;
+    --text-headline-lg-mobile: 24px;
+    --text-headline-lg-mobile--line-height: 30px;
+    --text-headline-lg-mobile--letter-spacing: -0.25px;
+    --text-headline-md: 24px;
+    --text-headline-md--line-height: 30px;
+    --text-headline-md--letter-spacing: -0.25px;
+    --text-headline-sm: 18px;
+    --text-headline-sm--line-height: 24px;
+    --text-headline-sm--letter-spacing: 0px;
+    --text-body-lg: 18px;
+    --text-body-lg--line-height: 28px;
+    --text-body-md: 15px;
+    --text-body-md--line-height: 24px;
+    --text-body-sm: 13px;
+    --text-body-sm--line-height: 20px;
+    --text-label-lg: 14px;
+    --text-label-lg--line-height: 20px;
+    --text-label-lg--letter-spacing: 0.25px;
+    --text-label-mono: 12px;
+    --text-label-mono--line-height: 16px;
+    --text-label-mono--letter-spacing: 1.5px;
+
+    /* Transitions */
+    --transition-duration-state-change: 200ms;
+}
+
+@layer base {
+    html {
+        font-family: var(--font-sans);
+        color: var(--color-on-surface);
+        background-color: var(--color-surface);
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    h1, h2, h3, h4, .font-display {
+        font-family: var(--font-display);
+    }
+
+    .font-mono-label {
+        font-family: var(--font-mono);
+        font-size: 12px;
+        font-weight: 500;
+        line-height: 16px;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+    }
+}
+
+.material-symbols-outlined {
+    display: inline-block;
+    width: 1em;
+    height: 1em;
+    line-height: 1 !important;
+    box-sizing: content-box;
+    overflow: hidden;
+    white-space: nowrap;
+    direction: ltr;
+    vertical-align: middle;
+}
+
+[x-cloak] {
+    display: none !important;
+}
